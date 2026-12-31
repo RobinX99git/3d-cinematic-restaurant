@@ -5,7 +5,7 @@ A scroll-driven concept website for a fictional Budapest burger kitchen. As you 
 **Live:** https://robinx99git.github.io/3d-cinematic-restaurant/
 
 ## Tech
-- Single `index.html`, no build step
+- `index.html` + `css/style.css` + `js/main.js`, no build step
 - GSAP + ScrollTrigger (CDN) for scroll animation
 - Photography from Unsplash
 - Fully responsive
